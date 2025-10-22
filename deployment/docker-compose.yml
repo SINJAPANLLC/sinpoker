@@ -1,0 +1,18 @@
+version: '3.8'
+
+services:
+  web:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+    volumes:
+      - ./perfect_clone:/app/public
+    
+  api:
+    build: ./api_mocks
+    ports:
+      - "3001:3001"
+    environment:
+      - NODE_ENV=production

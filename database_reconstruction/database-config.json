@@ -1,0 +1,12 @@
+{
+  "type": "sqlite",
+  "file": "clone_database.db",
+  "tables": [
+    "users",
+    "content"
+  ],
+  "migrations": [
+    "001_create_users_table.sql",
+    "002_create_content_table.sql"
+  ]
+}

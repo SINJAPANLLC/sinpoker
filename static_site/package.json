@@ -1,0 +1,14 @@
+{
+  "name": "clone-www-kkpoker-net",
+  "version": "1.0.0",
+  "description": "Static clone of www.kkpoker.net",
+  "scripts": {
+    "build": "vite build",
+    "preview": "vite preview",
+    "serve": "http-server dist -p 3000"
+  },
+  "devDependencies": {
+    "vite": "^4.0.0",
+    "http-server": "^14.0.0"
+  }
+}

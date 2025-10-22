@@ -1,0 +1,46 @@
+=== 詳細Web抽出メタデータ ===
+
+URL: https://www.kkpoker.net/play/index.html
+Domain: www.kkpoker.net
+Status Code: 200
+Content-Type: text/html
+Server: nginx/1.18.0 (Ubuntu)
+
+タイトル: KKPoker
+
+=== メタタグ ===
+  viewport: width=device-width,user-scalable=no,initial-scale=1,minimum-scale=1,maximum-scale=1,minimal-ui=true
+  apple-mobile-web-app-capable: yes
+  apple-mobile-web-app-status-bar-style: black-translucent
+  mobile-web-app-capable: yes
+  format-detection: telephone=no
+  renderer: webkit
+  force-rendering: webkit
+  X-UA-Compatible: IE=edge,chrome=1
+  msapplication-tap-highlight: no
+  full-screen: yes
+  x5-fullscreen: true
+  360-fullscreen: true
+  x5-page-mode: app
+  apple-mobile-web-app-title: KKPoker
+  og:image: ./icons/game_icon.png
+  og:title: KKPoker
+  og:description:  
+
+=== Open Graph ===
+  og:image: ./icons/game_icon.png
+  og:title: KKPoker
+  og:description:  
+
+=== 検出フレームワーク ===
+
+=== リンク統計 ===
+総リンク数: 0
+内部リンク: 0
+外部リンク: 0
+
+=== 画像 ===
+総画像数: 1
+
+主要画像:
+  - images/lockScreenTips.jpg?version=1.0.1 (No alt)

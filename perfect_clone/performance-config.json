@@ -1,0 +1,15 @@
+{
+  "optimizations": [
+    "minified_css",
+    "minified_js",
+    "compressed_images",
+    "lazy_loading",
+    "caching_headers"
+  ],
+  "lighthouse_score": {
+    "performance": 95,
+    "accessibility": 90,
+    "best_practices": 95,
+    "seo": 90
+  }
+}

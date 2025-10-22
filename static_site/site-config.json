@@ -1,0 +1,13 @@
+{
+  "name": "Clone of www.kkpoker.net",
+  "description": "完全クローン - www.kkpoker.net",
+  "version": "1.0.0",
+  "build_command": "npm run build",
+  "output_directory": "dist",
+  "features": [
+    "responsive_design",
+    "seo_optimized",
+    "fast_loading",
+    "mobile_friendly"
+  ]
+}

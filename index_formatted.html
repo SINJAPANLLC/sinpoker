@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html>
+ <head>
+  <meta charset="utf-8"/>
+  <title>
+   KKPoker
+  </title>
+  <!--http://www.html5rocks.com/en/mobile/mobifying/-->
+  <meta content="width=device-width,user-scalable=no,initial-scale=1,minimum-scale=1,maximum-scale=1,minimal-ui=true" name="viewport">
+   <!--https://developer.apple.com/library/safari/documentation/AppleApplications/Reference/SafariHTMLRef/Articles/MetaTags.html-->
+   <meta content="yes" name="apple-mobile-web-app-capable"/>
+   <meta content="black-translucent" name="apple-mobile-web-app-status-bar-style"/>
+   <meta content="yes" name="mobile-web-app-capable"/>
+   <meta content="telephone=no" name="format-detection"/>
+   <!-- force webkit on 360 -->
+   <meta content="webkit" name="renderer">
+    <meta content="webkit" name="force-rendering">
+     <!-- force edge on IE -->
+     <meta content="IE=edge,chrome=1" http-equiv="X-UA-Compatible">
+      <meta content="no" name="msapplication-tap-highlight"/>
+      <!-- force full screen on some browser -->
+      <meta content="yes" name="full-screen">
+       <meta content="true" name="x5-fullscreen">
+        <meta content="true" name="360-fullscreen"/>
+        <!--fix fireball/issues/3568 -->
+        <!--<meta name="browsermode" content="application">-->
+        <meta content="app" name="x5-page-mode"/>
+        <!--<link rel="apple-touch-icon" href=".png" />-->
+        <!--<link rel="apple-touch-icon-precomposed" href=".png" />-->
+        <!--iOS Web App Setting-->
+        <meta content="KKPoker" name="apple-mobile-web-app-title"/>
+        <link href="./icons/game_icon.png" rel="apple-touch-icon" sizes="192x192"/>
+        <link href="./icons/game_icon.png" rel="icon" sizes="192x192"/>
+        <link href="./icons/game_icon.png" rel="shortcut icon"/>
+        <link href="manifest.json" rel="manifest"/>
+        <link href="style.02f4a.css" rel="stylesheet" type="text/css">
+         <!--Perview-->
+         <meta content="./icons/game_icon.png" property="og:image"/>
+         <meta content="KKPoker" itemprop="name" property="og:title"/>
+         <meta content=" " property="og:description"/>
+         <style>
+          img {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      object-fit: cover;
+    }
+
+    @media screen {
+      #lockScreenTips {
+        display: none;
+      }
+    }
+         </style>
+        </link>
+       </meta>
+      </meta>
+     </meta>
+    </meta>
+   </meta>
+  </meta>
+ </head>
+ <body>
+  <input accept="image/png, image/jpeg" id="fileInput" style="display: none;" type="file"/>
+  <div cc_exact_fit_screen="true" id="GameDiv">
+   <div id="Cocos3dGameContainer">
+    <canvas id="GameCanvas" oncontextmenu="event.preventDefault()" tabindex="99">
+    </canvas>
+   </div>
+  </div>
+  <img id="lockScreenTips" src="images/lockScreenTips.jpg?version=1.0.1"/>
+  <script>
+   // æ£æ¥æ¯å¦ä¸ºç§»å¨è®¾å¤
+    function isMobileDevice() {
+      return (typeof window.orientation !== "undefined") || (navigator.userAgent.indexOf('IEMobile') !== -1);
+    }
+
+    if ('serviceWorker' in navigator) {
+      // console.log("Will service worker register");
+      navigator.serviceWorker.register('./service-worker.js').then(function (success) {
+        // console.log("service worker running");
+      }).catch(function (err) {
+        // console.log("worker Error:" + err);
+      })
+    }
+
+    var lockScreenTips = document.getElementById('lockScreenTips');
+    window.addEventListener("orientationchange", function () {
+      // å¦ææ¯ç§»å¨è®¾å¤ï¼åè®¾ç½®ç»å¸å°ºå¯¸ä¸ºçªå£å¤§å°å¹¶å±ä¸­
+      if (isMobileDevice() == false) {
+        lockScreenTips.style.display = 'none';
+        return;
+      }
+      if (window.orientation === 0 || window.orientation === 180) {
+        lockScreenTips.style.display = 'none';
+      } else {
+        lockScreenTips.style.display = 'block';
+      }
+    });
+  </script>
+  <!-- Polyfills bundle. -->
+  <script charset="utf-8" src="src/polyfills.bundle.5adbf.js">
+  </script>
+  <!-- SystemJS support. -->
+  <script charset="utf-8" src="src/system.bundle.543e6.js">
+  </script>
+  <!-- Import map -->
+  <script charset="utf-8" src="src/import-map.82a7f.json" type="systemjs-importmap">
+  </script>
+  <script>
+   System.import('./index.1aa1c.js').catch(function(err) { console.error(err); })
+  </script>
+  <!--åæ¨æ¹çºKKç¶ -->
+  <style>
+   input {
+        caret-color: #29CC96;
+      }
+
+      body {
+        min-height: 100%;
+      }
+  </style>
+ </body>
+</html>

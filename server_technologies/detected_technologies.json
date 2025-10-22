@@ -1,0 +1,27 @@
+{
+  "technologies": [
+    "Angular",
+    "Server: nginx/1.18.0 (Ubuntu)"
+  ],
+  "headers": {
+    "Content-Type": "text/html",
+    "Transfer-Encoding": "chunked",
+    "Connection": "keep-alive",
+    "Server": "nginx/1.18.0 (Ubuntu)",
+    "Last-Modified": "Tue, 21 Oct 2025 07:10:09 GMT",
+    "Content-Encoding": "gzip",
+    "Access-Control-Allow-Origin": "*, *",
+    "Access-Control-Allow-Credentials": "true, true",
+    "Access-Control-Allow-Headers": "X-Requested-With,Content-Type, X-Requested-With",
+    "Access-Control-Allow-Methods": "GET,POST,OPTIONS, GET,POST",
+    "Date": "Wed, 22 Oct 2025 23:43:08 GMT",
+    "Cache-Control": "no-cache,t-revalidate, proxy-revalidate, max-age=0",
+    "ETag": "W/\"68f731d1-10fe\"",
+    "Vary": "accept-encoding",
+    "X-Cache": "RefreshHit from cloudfront",
+    "Via": "1.1 9f123bc2843b3423426971da412dd7ce.cloudfront.net (CloudFront)",
+    "X-Amz-Cf-Pop": "NRT57-P1",
+    "X-Amz-Cf-Id": "4WqimRSDZcgE5uk4VPqVJ1Q9xkMvz7LrucgY7OjOIKA4nk5SBtj0XQ=="
+  },
+  "cookies": ""
+}
